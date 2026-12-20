@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>2026 청년미래적금·ISA 만기 비교 계산기 | 청년도약계좌 갈아타기·정부기여금 모의계산</title>
+<meta name="description" content="출생연도·소득·직종만 넣으면 2026년 청년미래적금 가입 가능 여부와 적용 유형(우대형 12%·일반형 6%·비과세 전용)을 자동 판정하고, 3년 만기 예상 수령액을 ISA·일반 과세 적금과 비교합니다. 청년도약계좌 유지 vs 갈아타기, 정부기여금·비과세 효과, 일반 적금 환산 수익률까지 무료로 계산하세요.">
+<meta name="keywords" content="청년미래적금 계산기, 청년미래적금 시뮬레이션, 청년미래적금 2026, 청년도약계좌 갈아타기, 청년도약계좌 비교, ISA 계산기, ISA 비과세, 정부기여금 계산, 우대형 12%, 일반형 6%, 청년미래적금 금리, 청년 적금 추천">
+<meta name="author" content="청년적금 비교 계산기">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0e2440">
+<meta name="format-detection" content="telephone=no">
+
+<!-- Google AdSense 사이트 소유 확인 -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9350184726205705" crossorigin="anonymous"></script>
+
+<link rel="canonical" href="https://nannanii.github.io/youth-savings-calc/">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="청년적금 비교 계산기">
+<meta property="og:title" content="2026 청년미래적금·ISA 만기 비교 계산기">
+<meta property="og:description" content="가입 유형 자동 판정부터 3년 만기 예상 수령액, ISA·일반 적금 비교, 청년도약계좌 갈아타기까지 한 번에 계산합니다.">
+<meta property="og:url" content="https://nannanii.github.io/youth-savings-calc/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="2026 청년미래적금·ISA 만기 비교 계산기">
+<meta name="twitter:description" content="청년미래적금 가입 판정과 만기 수령액을 ISA·일반 적금과 무료로 비교합니다.">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f2f57'/%3E%3Ctext x='16' y='22' font-family='Helvetica,Arial,sans-serif' font-size='15' font-weight='bold' fill='%23fff' text-anchor='middle'%3E%EC%A0%81%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+
+<!-- ============================================================
+     구조화 데이터 (검색 결과 리치 스니펫)
+     - WebApplication : 무료 청년미래적금·ISA 비교 계산기
+     - FAQPage        : 아래 본문의 자주 묻는 질문과 같은 내용
+     - BreadcrumbList
+     ============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://nannanii.github.io/youth-savings-calc/#app",
+      "name": "2026 청년미래적금·ISA 만기 비교 계산기",
+      "url": "https://nannanii.github.io/youth-savings-calc/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any (웹 브라우저)",
+      "inLanguage": "ko-KR",
+      "description": "출생연도·소득·직종을 입력하면 2026년 청년미래적금 가입 유형(우대형 12%·일반형 6%·비과세 전용)을 판정하고, 3년 만기 예상 수령액을 ISA·일반 과세 적금과 비교하는 무료 웹 계산기입니다.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "featureList": [
+        "청년미래적금 가입 가능 여부·적용 유형(우대형 12%·일반형 6%·비과세 전용) 자동 판정",
+        "만 19~34세·병역 최대 6년 차감 연령 계산",
+        "총급여·종합소득·소상공인 매출 및 가구 중위소득 기준 판정",
+        "3년 만기 예상 수령액(원금·정부기여금·비과세이자) 계산",
+        "ISA·일반 과세 적금과 세후 수령액·환산 수익률 비교",
+        "청년도약계좌 5년 유지 vs 청년미래적금 3년 갈아타기 비교"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://nannanii.github.io/youth-savings-calc/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "청년미래적금 가입 대상은 누구인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "가입일 현재 만 19~34세(병역 이행기간은 최대 6년 차감)이면서 직전 과세기간 총급여 7,500만 원(종합소득 6,300만 원) 이하 또는 연매출 3억 원 이하 소상공인이고, 가구 중위소득 200% 이하(맞벌이 2인 가구 250% 이하)인 청년입니다. 우대형은 총급여 3,600만 원(종합소득 2,600만 원) 이하 중소기업 재직·신규취업자 또는 연매출 1억 원 이하 소상공인으로서 가구 중위소득 150% 이하(맞벌이 2인 200% 이하)인 경우입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "청년미래적금 우대형과 일반형은 어떻게 다른가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "우대형은 납입액의 12%, 일반형은 6%를 정부 기여금으로 매칭합니다. 월 50만 원씩 3년 납입하면 우대형은 기여금 216만 원, 일반형은 108만 원이고 이자소득 비과세는 같습니다. 총급여 6,000만 원(종합소득 4,800만 원)을 넘어 7,500만 원(종합소득 6,300만 원) 이하인 구간은 기여금 없이 이자소득 비과세 혜택만 받습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "청년미래적금에 월 50만 원씩 3년 넣으면 얼마를 받나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "연 7% 금리를 가정하면 일반형은 원금 1,800만 원에 정부기여금 108만 원, 이자 약 202만 원을 더해 약 2,110만 원(일반 단리 적금 연 13.2% 수준)이고, 우대형은 기여금 216만 원과 이자 약 211만 원을 더해 약 2,227만 원(연 18.2% 수준)입니다. 연 8%라면 일반형 약 2,138만 원, 우대형 약 2,255만 원입니다. 기여금 이자는 기본금리 5%를 적용합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "청년도약계좌에서 청년미래적금으로 갈아타도 손해가 없나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "청년미래적금 가입 승인을 받은 뒤 계좌개설 기간 안에 기존 청년도약계좌를 '청년미래적금 가입 목적 특별중도해지'하면 그때까지의 정부기여금과 이자소득 비과세 혜택을 유지한 채 환급받을 수 있습니다. 다만 해지 환급금을 청년미래적금에 일시납입하는 것은 되지 않으며, 청년도약계좌를 5년 만기까지 유지한 사람은 청년미래적금에 가입할 수 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "병역을 다녀왔는데 나이는 어떻게 계산하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "가입일 현재 연령에서 병역 이행기간을 최대 6년(72개월)까지 빼고 계산합니다. 예를 들어 현재 35세인 사람이 2년 복무했다면 33세로 보아 가입할 수 있습니다. 이 계산기는 2026년 모집 기준 출생연도로 계산하므로 생일 전후 1살 차이는 실제 모집공고의 생년월일 기준으로 확인하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "청년미래적금과 ISA 중 어느 쪽이 유리한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "청년미래적금은 정부기여금 6~12%와 이자소득 전액 비과세가 붙어 ISA(일반형 순수익 200만 원·서민형 400만 원까지 비과세, 초과분 9.9% 분리과세)보다 유리한 경우가 많습니다. 다만 ISA는 연 2,000만 원까지 납입할 수 있고 펀드·ETF 등 운용 수익률에 따라 결과가 달라지므로, 같은 월 납입액·3년·같은 수익률 가정으로 비교해 보세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "계산 결과가 실제 만기 수령액과 다른 이유는 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "이 계산기는 금융위원회 2026년 안내와 조세특례제한법을 바탕으로 단리·매월 정액 납입을 가정한 모의 계산기입니다. 실제 만기 수령액은 은행별 우대금리 조건(급여이체·카드·자동이체 등), 납입 시기와 금액, 가입 유형 심사 결과에 따라 달라질 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "2027년 청년미래적금 3차 모집에서 달라지는 점이 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "금융위원회 안내에 따르면 2027년 예산안이 국회 심의를 거쳐 확정되면 청년미래적금 가입대상이 모든 청년으로 확대되고 우대형 기여금 매칭비율이 12%에서 15%(지방 중소기업 근무 시 25%)로 상향될 예정이며, 기존 가입자에게도 소급 지급될 예정입니다. 확정 내용은 3차 모집 공고에서 확인하세요."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://nannanii.github.io/youth-savings-calc/" },
+        { "@type": "ListItem", "position": 2, "name": "2026 청년미래적금·ISA 만기 비교 계산기", "item": "https://nannanii.github.io/youth-savings-calc/#calc" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로 가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">적</span>
+      <span class="brand-name">청년적금 비교 계산기<small>2026 청년미래적금·ISA · 무료</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#calc">가입 판정·계산</a>
+      <a href="#compare">3년 비교</a>
+      <a href="#rollover">도약계좌 갈아타기</a>
+      <a href="#guide">계산 원리</a>
+      <a href="#faq">자주 묻는 질문</a>
+      <a href="about.html">사이트 소개</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+
+    <!-- ── 히어로 ─────────────────────────────────────────── -->
+    <section class="hero">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>2026년 모집 기준 · 금융위원회 청년미래적금 안내 반영</p>
+      <h1>2026 청년미래적금·ISA 만기 비교 계산기</h1>
+      <p class="lead">
+        출생연도와 소득·직종만 넣으면 <strong>청년미래적금 가입 가능 여부와 적용 유형</strong>(우대형 12% · 일반형 6% · 비과세 전용)을
+        자동으로 판정하고, 3년 만기 예상 수령액을 <strong>ISA·일반 과세 적금</strong>과 나란히 비교합니다.
+        청년도약계좌를 계속 유지할지, 청년미래적금으로 갈아탈지도 함께 따져 볼 수 있습니다.
+      </p>
+      <div class="hero-meta">
+        <span class="chip"><strong>기본금리</strong> 5% + 우대 2~3%p</span>
+        <span class="chip"><strong>정부기여금</strong> 6% · 12%</span>
+        <span class="chip"><strong>3년 비과세</strong> 이자소득세 0원</span>
+        <span class="chip"><strong>월 한도</strong> 최대 50만 원</span>
+        <span class="chip"><strong>서버 전송</strong> 없음</span>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         [광고 슬롯 ①] 상단 가로형 (리더보드·반응형)
+         애드센스 승인 후 아래 주석을 지우고 ins 태그를 넣으면 됩니다.
+         <ins class="adsbygoogle" style="display:block"
+              data-ad-client="ca-pub-9350184726205705"
+              data-ad-slot="0000000000"
+              data-ad-format="auto"
+              data-full-width-responsive="true"></ins>
+         <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+         ============================================================ -->
+    <div class="ad-slot" aria-hidden="true">광고 영역 · 상단</div>
+
+    <!-- ── 계산기 ──────────────────────────────────────────── -->
+    <div id="calc">
+      <div class="layout-2">
+
+        <!-- 입력 -->
+        <div class="card">
+          <div class="card-head">
+            <h3>내 조건 입력</h3>
+            <p>출생연도·소득·직종을 넣으면 가입 유형과 만기 수령액이 바로 바뀝니다. 모르는 항목은 비워 두어도 됩니다.</p>
+          </div>
+
+          <div class="sample-grid">
+            <button type="button" class="btn btn--sample" id="f-sample-sme">
+              <span class="btn--sample-ico" aria-hidden="true">🏢</span>
+              <span class="btn--sample-text">
+                중소기업 청년 샘플
+                <small>1997년생 · 중소기업 · 총급여 3,200만 원 · 우대형 12%</small>
+              </span>
+            </button>
+            <button type="button" class="btn btn--sample" id="f-sample-office">
+              <span class="btn--sample-ico" aria-hidden="true">💼</span>
+              <span class="btn--sample-text">
+                직장인 샘플
+                <small>1998년생 · 일반 직장인 · 총급여 4,500만 원 · 일반형 6%</small>
+              </span>
+            </button>
+          </div>
+
+          <p class="callout callout--info" id="f-sample-status" hidden>
+            <span class="ico" aria-hidden="true">✓</span>
+            <span id="f-sample-status-text"></span>
+          </p>
+
+          <h4 class="form-sub">1. 나이·병역</h4>
+          <div class="field-grid">
+            <div class="field">
+              <label for="f-birth">출생연도</label>
+              <div class="input-suffix">
+                <input class="input" type="number" id="f-birth" inputmode="numeric" min="1950" max="2015" step="1" placeholder="예: 1997" value="">
+                <span class="unit">년</span>
+              </div>
+              <span class="hint">2026년 모집 기준 만 19~34세. 생일 전후 1살 차이는 모집공고의 생년월일 기준으로 확인하세요.</span>
+            </div>
+
+            <div class="field">
+              <label>군필 기간 (병역 이행)</label>
+              <div class="dual-select">
+                <select class="select" id="f-mil-years" aria-label="군필 기간 년">
+                  <option value="0" selected>0년</option>
+                  <option value="1">1년</option>
+                  <option value="2">2년</option>
+                  <option value="3">3년</option>
+                  <option value="4">4년</option>
+                  <option value="5">5년</option>
+                  <option value="6">6년</option>
+                </select>
+                <select class="select" id="f-mil-months" aria-label="군필 기간 월">
+                  <option value="0" selected>0개월</option>
+                  <option value="1">1개월</option>
+                  <option value="2">2개월</option>
+                  <option value="3">3개월</option>
+                  <option value="4">4개월</option>
+                  <option value="5">5개월</option>
+                  <option value="6">6개월</option>
+                  <option value="7">7개월</option>
+                  <option value="8">8개월</option>
+                  <option value="9">9개월</option>
+                  <option value="10">10개월</option>
+                  <option value="11">11개월</option>
+                </select>
+              </div>
+              <span class="hint">병역 이행기간은 최대 6년(72개월)까지 나이에서 뺍니다. 예: 35세 + 2년 복무 → 33세.</span>
+            </div>
+          </div>
+
+          <h4 class="form-sub">2. 소득·직종</h4>
+          <div class="field-grid">
+            <div class="field">
+              <label for="f-job">직종 유형</label>
+              <select class="select" id="f-job">
+                <option value="sme" selected>중소기업 재직·신규취업자</option>
+                <option value="general">일반 직장인</option>
+                <option value="small">소상공인 (연매출 기준)</option>
+              </select>
+              <span class="hint">우대형(12%)은 중소기업 재직·신규취업자 또는 소상공인만 해당합니다.</span>
+            </div>
+
+            <div class="field" id="field-income-kind">
+              <label for="f-income-kind">소득 구분</label>
+              <select class="select" id="f-income-kind">
+                <option value="gross" selected>총급여 (근로소득)</option>
+                <option value="comprehensive">종합소득 (사업·프리랜서)</option>
+              </select>
+              <span class="hint">직전 과세기간(2025년) 국세청 확정 소득 기준입니다.</span>
+            </div>
+
+            <div class="field field--full">
+              <label for="f-income" id="label-income">연 소득 — 총급여</label>
+              <div class="input-suffix">
+                <input class="input" type="number" id="f-income" inputmode="numeric" min="0" step="100000" placeholder="예: 32000000" value="">
+                <span class="unit">원</span>
+              </div>
+              <span class="hint" id="hint-income">직전 과세기간(2025년) 총급여. 7,500만 원 이하 가입 가능 · 3,600만 원 이하 우대형 · 6,000만 원 이하 일반형.</span>
+            </div>
+
+            <div class="field">
+              <label for="f-household">가구 소득 (기준 중위소득 대비)</label>
+              <select class="select" id="f-household">
+                <option value="150">150% 이하</option>
+                <option value="200" selected>150% 초과 ~ 200% 이하</option>
+                <option value="250">200% 초과 ~ 250% 이하</option>
+                <option value="999">250% 초과</option>
+              </select>
+              <span class="hint">가입일이 속한 연도의 기준 중위소득. 주민등록등본상 가구원(본인·배우자·부모·자녀·미성년 형제자매) 기준입니다.</span>
+            </div>
+
+            <div class="field">
+              <label>맞벌이 2인 가구</label>
+              <label class="check" for="f-double">
+                <input type="checkbox" id="f-double">
+                <span>맞벌이 2인 가구 완화 기준 적용
+                  <small>본인·배우자 모두 소득 확인이 가능한 2인 가구는 우대형 200% 이하·일반형 250% 이하로 완화됩니다.</small>
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <h4 class="form-sub">3. 납입·금리</h4>
+          <div class="field-grid">
+            <div class="field field--full">
+              <label for="f-monthly">월 납입 희망액</label>
+              <div class="input-suffix">
+                <input class="input" type="number" id="f-monthly" inputmode="numeric" min="10000" max="700000" step="10000" value="500000">
+                <span class="unit">원</span>
+              </div>
+              <span class="hint">청년미래적금·3년 비교는 월 최대 50만 원, 청년도약계좌 비교는 월 최대 70만 원까지 반영됩니다. 청년미래적금은 1만 원~50만 원 사이에서 자유롭게 납입합니다.</span>
+            </div>
+
+            <div class="field">
+              <label for="f-youth-rate">청년미래적금 예상 금리 (연)</label>
+              <div class="input-suffix">
+                <input class="input" type="number" id="f-youth-rate" inputmode="decimal" min="0" max="15" step="0.1" value="7.0">
+                <span class="unit">%</span>
+              </div>
+              <span class="hint">3년 고정. 기본 5% + 공통·은행 우대 2~3%p → 최대 7~8%. (기여금 이자는 기본금리 5% 적용)</span>
+            </div>
+
+            <div class="field">
+              <label for="f-compare-rate">ISA·일반 적금 예상 수익률 (연)</label>
+              <div class="input-suffix">
+                <input class="input" type="number" id="f-compare-rate" inputmode="decimal" min="0" max="20" step="0.1" value="5.0">
+                <span class="unit">%</span>
+              </div>
+              <span class="hint">ISA와 일반 과세 적금에 같은 수익률을 적용해 세제 혜택만 비교합니다. 예금 위주 ISA·시중 3년 적금 금리 수준을 넣어 보세요.</span>
+            </div>
+
+            <div class="field field--full">
+              <label for="f-isa-type">ISA 가입 유형</label>
+              <select class="select" id="f-isa-type">
+                <option value="general" selected>일반형 — 순수익 200만 원까지 비과세</option>
+                <option value="seomin">서민형 — 순수익 400만 원까지 비과세 (총급여 5,000만·종합소득 3,800만 원 이하)</option>
+              </select>
+              <span class="hint">서민형 요건에 해당하지 않는 소득을 입력하면 일반형으로 자동 계산합니다.</span>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn btn--ghost" id="f-reset">초기화</button>
+          </div>
+        </div>
+
+        <!-- 결과 -->
+        <div>
+          <div class="result">
+            <div class="result-label">
+              <span id="r-total-label">청년미래적금 가입 판정</span>
+              <span class="badge badge--unknown" id="r-badge">조건 입력</span>
+            </div>
+            <div class="result-value"><span id="r-total">—</span><small id="r-total-unit"></small></div>
+            <p class="result-sub" id="r-summary">출생연도와 연 소득을 입력하면 가입 유형과 3년 만기 예상 수령액을 계산합니다. 처음이면 위의 샘플 버튼을 눌러 보세요.</p>
+            <dl class="result-grid">
+              <div>
+                <dt>납입원금</dt>
+                <dd id="r-principal">—</dd>
+              </div>
+              <div>
+                <dt>정부기여금</dt>
+                <dd id="r-contribution">—</dd>
+              </div>
+              <div>
+                <dt>비과세이자</dt>
+                <dd id="r-interest">—</dd>
+              </div>
+              <div>
+                <dt>일반 적금 환산 수익률</dt>
+                <dd id="r-effective">—</dd>
+              </div>
+            </dl>
+            <p class="result-sub" style="margin-top:14px;font-size:.78rem;opacity:.85">
+              ※ 모의 계산 결과입니다. 실제 만기 수령액은 은행별 우대금리 조건·정부기여금 심사 결과에 따라 달라질 수 있습니다.
+            </p>
+          </div>
+
+          <div class="card" style="margin-top:16px">
+            <div class="card-head">
+              <h3>가입 요건 진단</h3>
+              <p>나이 → 소득 → 직종·가입 유형 → 가구소득 순서로 요건을 확인합니다.</p>
+            </div>
+
+            <ul class="elig-list" id="elig-list">
+              <li class="elig-row is-info" id="elig-age">
+                <span class="elig-ico" id="elig-age-ico" aria-hidden="true">i</span>
+                <div class="elig-body">
+                  <strong>나이 (만 19~34세)</strong>
+                  <span class="elig-text" id="elig-age-text">출생연도를 입력하면 2026년 기준 나이를 계산합니다. (병역 최대 6년 차감)</span>
+                </div>
+              </li>
+              <li class="elig-row is-info" id="elig-income">
+                <span class="elig-ico" id="elig-income-ico" aria-hidden="true">i</span>
+                <div class="elig-body">
+                  <strong>소득 (총급여)</strong>
+                  <span class="elig-text" id="elig-income-text">총급여를 입력하세요. 가입 상한 7,500만 원.</span>
+                </div>
+              </li>
+              <li class="elig-row is-info" id="elig-job">
+                <span class="elig-ico" id="elig-job-ico" aria-hidden="true">i</span>
+                <div class="elig-body">
+                  <strong>직종·가입 유형</strong>
+                  <span class="elig-text" id="elig-job-text">직종 유형에 따라 우대형·일반형 대상이 달라집니다.</span>
+                </div>
+              </li>
+              <li class="elig-row is-info" id="elig-house">
+                <span class="elig-ico" id="elig-house-ico" aria-hidden="true">i</span>
+                <div class="elig-body">
+                  <strong>가구 소득 (기준 중위소득)</strong>
+                  <span class="elig-text" id="elig-house-text">우대형 150% 이하(맞벌이 200%) / 일반형·비과세 200% 이하(맞벌이 250%).</span>
+                </div>
+              </li>
+            </ul>
+
+            <p class="callout callout--info" id="elig-note" hidden>
+              <span class="ico" aria-hidden="true">i</span>
+              <span id="elig-note-text"></span>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── 3년 비교 ─────────────────────────────────────── -->
+      <div class="card" id="compare" style="margin-top:16px">
+        <div class="card-head">
+          <h3>3년 만기 비교 — 청년미래적금 vs ISA vs 일반 과세 적금</h3>
+          <p>같은 월 납입액·같은 기간(36개월)·같은 수익률 가정으로 세후 수령액을 비교합니다. 청년미래적금은 월 50만 원 한도가 적용됩니다.</p>
+        </div>
+
+        <p class="callout callout--info" id="note-monthly-cap" hidden>
+          <span class="ico" aria-hidden="true">i</span>
+          <span id="note-monthly-cap-text"></span>
+        </p>
+
+        <!-- 막대 비교 -->
+        <div class="bar-chart" id="bar-chart" role="img" aria-label="3년 만기 세후 수령액 막대 비교">
+          <div class="bar-row" id="bar-youth-row">
+            <div class="bar-head"><span>청년미래적금</span><span class="bar-amt" id="bar-youth-amt">조건 입력</span></div>
+            <div class="bar-track"><div class="bar-fill bar-fill--youth" id="bar-youth"></div></div>
+          </div>
+          <div class="bar-row" id="bar-isa-row">
+            <div class="bar-head"><span>ISA</span><span class="bar-amt" id="bar-isa-amt">—</span></div>
+            <div class="bar-track"><div class="bar-fill bar-fill--isa" id="bar-isa"></div></div>
+          </div>
+          <div class="bar-row" id="bar-general-row">
+            <div class="bar-head"><span>일반 과세 적금</span><span class="bar-amt" id="bar-general-amt">—</span></div>
+            <div class="bar-track"><div class="bar-fill bar-fill--general" id="bar-general"></div></div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table compare-table">
+            <caption>3년(36개월) 만기 세후 수령액 비교 (단리·매월 정액 납입 가정)</caption>
+            <thead>
+              <tr>
+                <th scope="col">상품</th>
+                <th scope="col">납입원금</th>
+                <th scope="col">정부기여금</th>
+                <th scope="col">세후이자</th>
+                <th scope="col">총 수령액</th>
+                <th scope="col">일반 적금 환산 수익률</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="is-highlight">
+                <th scope="row">청년미래적금<span class="row-note" id="r-youth-note">조건 입력 필요</span></th>
+                <td class="num" id="c-youth-principal">—</td>
+                <td class="num" id="c-youth-contribution">—</td>
+                <td class="num" id="c-youth-interest">—</td>
+                <td class="num" id="c-youth-total">—</td>
+                <td class="num" id="c-youth-eff">—</td>
+              </tr>
+              <tr>
+                <th scope="row">ISA <span id="r-isa-type-label">일반형</span><span class="row-note" id="r-isa-note">비과세 200만 원 초과분 9.9% 분리과세</span></th>
+                <td class="num" id="c-isa-principal">—</td>
+                <td class="num" id="c-isa-contribution">—</td>
+                <td class="num" id="c-isa-interest">—</td>
+                <td class="num" id="c-isa-total">—</td>
+                <td class="num" id="c-isa-eff">—</td>
+              </tr>
+              <tr>
+                <th scope="row">일반 과세 적금<span class="row-note">이자소득세 15.4%</span></th>
+                <td class="num" id="c-gen-principal">—</td>
+                <td class="num" id="c-gen-contribution">—</td>
+                <td class="num" id="c-gen-interest">—</td>
+                <td class="num" id="c-gen-total">—</td>
+                <td class="num" id="c-gen-eff">—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="callout callout--info" id="note-isa-type" hidden>
+          <span class="ico" aria-hidden="true">i</span>
+          <span id="note-isa-type-text"></span>
+        </p>
+
+        <p class="small text-muted" id="note-compare" style="margin-top:10px"></p>
+      </div>
+
+      <!-- ── 도약계좌 갈아타기 ─────────────────────────────── -->
+      <div class="card" id="rollover" style="margin-top:16px">
+        <div class="card-head">
+          <h3>청년도약계좌 5년 유지 vs 청년미래적금 3년 갈아타기</h3>
+          <p>이미 청년도약계좌를 갖고 있다면 유지했을 때의 5년 만기 예상액과 청년미래적금으로 갈아탔을 때의 3년 만기 예상액을 나란히 비교해 보세요.</p>
+        </div>
+
+        <div class="duo-grid">
+          <div class="duo-card">
+            <h4>청년도약계좌 5년 유지 (기존 가입자)</h4>
+            <div class="duo-total"><span id="roll-doak-total">0</span><small>원</small></div>
+            <dl>
+              <div><dt>납입원금</dt><dd id="roll-doak-principal">—</dd></div>
+              <div><dt>정부기여금</dt><dd id="roll-doak-contribution">—</dd></div>
+              <div><dt>비과세이자</dt><dd id="roll-doak-interest">—</dd></div>
+              <div><dt>일반 적금 환산 수익률</dt><dd id="roll-doak-eff">—</dd></div>
+            </dl>
+            <p class="note" id="roll-doak-note"></p>
+          </div>
+
+          <div class="duo-card duo-card--youth">
+            <h4>청년미래적금 3년 갈아타기</h4>
+            <div class="duo-total"><span id="roll-youth-total">—</span><small>원</small></div>
+            <dl>
+              <div><dt>납입원금</dt><dd id="roll-youth-principal">—</dd></div>
+              <div><dt>정부기여금</dt><dd id="roll-youth-contribution">—</dd></div>
+              <div><dt>비과세이자</dt><dd id="roll-youth-interest">—</dd></div>
+              <div><dt>일반 적금 환산 수익률</dt><dd id="roll-youth-eff">—</dd></div>
+            </dl>
+            <p class="note" id="roll-youth-note"></p>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption>청년도약계좌 vs 청년미래적금 핵심 차이</caption>
+            <thead>
+              <tr>
+                <th scope="col">구분</th>
+                <th scope="col">청년도약계좌</th>
+                <th scope="col">청년미래적금</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">만기</th><td>5년 (60개월)</td><td>3년 (36개월)</td></tr>
+              <tr><th scope="row">월 납입 한도</th><td>최대 70만 원 (자유적립식)</td><td>최대 50만 원 (자유적립식)</td></tr>
+              <tr><th scope="row">최대 납입원금</th><td>4,200만 원</td><td>1,800만 원</td></tr>
+              <tr><th scope="row">금리</th><td>기본 4.5% + 소득우대 0.5% + 은행우대 최대 1.0% = 최대 6.0% (3년 고정 후 2년 변동)</td><td>3년 고정 기본 5% + 우대 2~3%p = 최대 7~8%</td></tr>
+              <tr><th scope="row">정부기여금</th><td>소득구간별 매칭한도 40/50/60/70만 원에 6.0/4.6/3.7/3.0% + 초과분 3.0% (월 최대 2.1만~3.3만 원)</td><td>우대형 납입액의 12% · 일반형 6% (월 최대 6만·3만 원) · 비과세 전용은 기여금 없음</td></tr>
+              <tr><th scope="row">이자소득 비과세</th><td>적용 (가입 후 3년 이상 유지 시 일반 중도해지도 비과세 유지)</td><td>적용 (3년 만기·부득이한 사유 특별중도해지 시 유지)</td></tr>
+              <tr><th scope="row">신규 가입</th><td>2025년 12월 31일 종료 (기존 가입자만 유지)</td><td>2028년 12월 31일까지 모집별 신청 (2026년 1·2차 모집 완료, 2027년 3차 예고)</td></tr>
+              <tr><th scope="row">갈아타기</th><td>청년미래적금 가입 승인 후 계좌개설 기간 안에 '청년미래적금 가입 목적 특별중도해지' 시 기존 기여금·비과세를 유지한 채 환급</td><td>해지 환급금 일시납 불가 · 청년도약계좌 만기(5년) 수령자는 가입 불가</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="callout" id="roll-note"></p>
+      </div>
+
+      <!-- ── 계산 내역 ─────────────────────────────────────── -->
+      <div class="card" style="margin-top:16px">
+        <div class="card-head">
+          <h3>계산 내역</h3>
+          <p>단리·매월 같은 금액 납입 가정입니다. 이자는 원 단위 버림, 세금은 원 단위 반올림합니다.</p>
+        </div>
+        <ul class="detail-list">
+          <li><strong>청년미래적금 (3년)</strong><span id="d-youth">가입 요건을 입력하면 계산 내역이 표시됩니다.</span></li>
+          <li><strong>ISA (3년)</strong><span id="d-isa">가입 요건을 입력하면 계산 내역이 표시됩니다.</span></li>
+          <li><strong>일반 과세 적금 (3년)</strong><span id="d-general">가입 요건을 입력하면 계산 내역이 표시됩니다.</span></li>
+        </ul>
+      </div>
+    </div><!-- /#calc -->
+
+    <!-- [광고 슬롯 ②] 본문 중간 (계산기 아래 · 안내 글 위) -->
+    <div class="ad-slot ad-slot--inline" aria-hidden="true">광고 영역 · 본문 중간</div>
+
+    <!-- ── 본문 콘텐츠 ─────────────────────────────────────── -->
+    <article class="article" id="guide">
+      <h2>2026년 청년미래적금, 한눈에 이해하기</h2>
+
+      <p>
+        청년미래적금은 청년도약계좌의 뒤를 이어 2026년 6월 출시된 <strong>3년 만기 자유적립식 적금</strong>입니다.
+        매월 최대 50만 원까지 자유롭게 납입하면 정부가 납입액의 <strong>6%(일반형) 또는 12%(우대형)</strong>를 기여금으로 더해 주고,
+        이자소득세는 전액 면제됩니다. 금리는 3년 고정으로 기본금리 5%에 은행별 우대금리 2~3%p가 더해져
+        최대 연 7~8% 수준입니다. 조세특례제한법 제91조의25에 따라 <strong>2028년 12월 31일까지</strong> 가입할 수 있습니다.
+      </p>
+
+      <h3>① 가입 대상과 유형 판정 기준</h3>
+      <p>
+        가입 대상은 가입일 현재 <strong>만 19~34세</strong> 청년입니다. 병역을 이행한 경우 병역 기간을 최대 6년까지 빼고 나이를 계산합니다.
+        소득·매출과 가구 중위소득 요건을 함께 충족해야 하며, 조건에 따라 매칭 비율이 달라집니다.
+      </p>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <caption>2026년 청년미래적금 가입 유형별 기준 (금융위원회 2026년 안내)</caption>
+          <thead>
+            <tr>
+              <th scope="col">구분</th>
+              <th scope="col">연소득·연매출</th>
+              <th scope="col">가구 중위소득 (맞벌이 2인 가구)</th>
+              <th scope="col">정부기여금</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">우대형 — 중소기업 재직·신규취업자</th>
+              <td>총급여 3,600만 원 (종합소득 2,600만 원) 이하</td>
+              <td>150% 이하 (200% 이하)</td>
+              <td>12%</td>
+            </tr>
+            <tr>
+              <th scope="row">우대형 — 소상공인</th>
+              <td>연매출 1억 원 이하</td>
+              <td>150% 이하 (200% 이하)</td>
+              <td>12%</td>
+            </tr>
+            <tr>
+              <th scope="row">일반형</th>
+              <td>총급여 6,000만 원 (종합소득 4,800만 원) 이하 또는 연매출 3억 원 이하</td>
+              <td>200% 이하 (250% 이하)</td>
+              <td>6%</td>
+            </tr>
+            <tr>
+              <th scope="row">비과세 전용</th>
+              <td>총급여 6,000만 원 초과 ~ 7,500만 원 (종합소득 4,800만 원 초과 ~ 6,300만 원) 이하</td>
+              <td>200% 이하 (250% 이하)</td>
+              <td>없음 (이자소득 비과세만)</td>
+            </tr>
+            <tr>
+              <th scope="row">가입 불가</th>
+              <td colspan="3">총급여 7,500만 원(종합소득 6,300만 원) 또는 연매출 3억 원 초과, 가구소득 요건 초과, 만 19~34세 밖</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small text-muted">
+        직전 3개 과세기간 중 1회 이상 금융소득종합과세 대상자였던 경우에는 가입할 수 없습니다. 연매출 3억 원을 넘는 소상공인도
+        종합소득 6,300만 원 이하이면 일반소득자로 가입할 수 있습니다. 2차 모집부터는 신청 단계에서 본인이 일반소득자·중소기업 재직자·소상공인 중
+        유형을 직접 선택합니다.
+      </p>
+
+      <h3>② 나이·병역 기준 자세히 보기</h3>
+      <p>
+        가입 연령은 가입일 현재 만 19세 이상 34세 이하입니다. 병역 이행기간은 <strong>최대 6년(72개월)</strong>까지 나이에서 차감하므로,
+        예를 들어 현재 35세인 사람이 2년 복무했다면 33세로 보아 가입할 수 있습니다. 2026년 1차 모집(계좌개설 7.27~8.7)에서는
+        1991년 1월 1일생부터 2007년 8월 7일생까지, 2차 모집(계좌개설 11.16~11.27)에서는 1991년 11월 17일생부터 2007년 11월 27일생까지가 대상이었습니다.
+        이 계산기는 2026년 모집을 기준으로 출생연도(2026 − 출생연도)와 병역 기간으로 계산하므로, 생일 전후 1살 차이는 실제 모집공고의 생년월일 기준으로 확인하세요.
+      </p>
+
+      <h3>③ 3년 만기 수령액 계산 공식</h3>
+      <p>
+        청년미래적금은 매월 1만 원~50만 원을 자유롭게 납입하는 적립식 상품입니다. 이 계산기는 매월 같은 금액을 36개월간 납입하는 것으로 가정하고
+        다음 공식으로 단리 계산합니다.
+      </p>
+      <div class="formula">
+        납입원금 = 월 납입액 × 36개월<br>
+        정부기여금 = 월 납입액 × 매칭률(우대형 12% · 일반형 6%) × 36개월<br>
+        예금 이자 = 월 납입액 × 연 금리 × 36 × 37 ÷ 2 ÷ 12 (= 월 납입액 × 연 금리 × 55.5)<br>
+        기여금 이자 = 월 기여금 × 기본금리 5% × 55.5<br>
+        이자소득세 = 0원 (비과세)<br>
+        만기 수령액 = 납입원금 + 정부기여금 + 예금 이자 + 기여금 이자<br>
+        일반 적금 환산 수익률 = (만기 수령액 − 납입원금) ÷ (월 납입액 × 55.5 × 0.846)
+      </div>
+      <p class="small text-muted">
+        0.846은 일반 과세 적금의 이자소득세 15.4%를 뺀 비율(1 − 0.154)입니다. 청년미래적금의 정부기여금 이자는 기본금리 5%를 적용하는 방식으로,
+        금융위원회가 발표한 7%·8% 금리 가정 예시와 같은 구조입니다. 정부 발표 금액은 만 원 단위로 반올림되어 있습니다.
+      </p>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <caption>월 50만 원 × 36개월 납입 시 만기 예상 수령액 (단리, 기여금 이자 기본금리 5%)</caption>
+          <thead>
+            <tr>
+              <th scope="col">가정 금리</th>
+              <th scope="col">유형</th>
+              <th scope="col">원금</th>
+              <th scope="col">정부기여금</th>
+              <th scope="col">이자</th>
+              <th scope="col">만기 수령액</th>
+              <th scope="col">일반 적금 환산</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">연 7%</th>
+              <td>일반형 (6%)</td>
+              <td>1,800만 원</td>
+              <td>108만 원</td>
+              <td>2,025,750원</td>
+              <td>21,105,750원 (약 2,110만 원)</td>
+              <td>연 13.2%</td>
+            </tr>
+            <tr>
+              <th scope="row">연 7%</th>
+              <td>우대형 (12%)</td>
+              <td>1,800만 원</td>
+              <td>216만 원</td>
+              <td>2,109,000원</td>
+              <td>22,269,000원 (약 2,227만 원)</td>
+              <td>연 18.2%</td>
+            </tr>
+            <tr>
+              <th scope="row">연 8%</th>
+              <td>일반형 (6%)</td>
+              <td>1,800만 원</td>
+              <td>108만 원</td>
+              <td>2,303,250원</td>
+              <td>21,383,250원 (약 2,138만 원)</td>
+              <td>연 14.4%</td>
+            </tr>
+            <tr>
+              <th scope="row">연 8%</th>
+              <td>우대형 (12%)</td>
+              <td>1,800만 원</td>
+              <td>216만 원</td>
+              <td>2,386,500원</td>
+              <td>22,546,500원 (약 2,255만 원)</td>
+              <td>연 19.4%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small text-muted">
+        금융위원회 발표 예시: 연 7% 가정 시 일반형 2,110만 원(단리 13.2% 적금 효과), 우대형 2,227만 원(18.2% 효과) /
+        연 8% 가정 시 일반형 2,138만 원(14.4%), 우대형 2,255만 원(19.4%).
+      </p>
+
+      <h3>④ 청년도약계좌 유지 vs 청년미래적금으로 갈아타기</h3>
+      <p>
+        청년도약계좌 신규 가입은 2025년 12월 31일로 끝났고, 기존 가입자만 계좌를 유지할 수 있습니다.
+        청년미래적금과 청년도약계좌는 원칙적으로 중복 가입이 안 되지만, 기존 청년도약계좌 가입자가 선택권을 지킬 수 있도록
+        <strong>청년미래적금 모집 기간에 한해 갈아타기</strong>가 허용됐습니다. 절차는 다음과 같습니다.
+      </p>
+      <ol class="step-list">
+        <li><strong>청년미래적금 가입 신청·심사</strong> — 가입 가능 통보를 받아야 합니다.</li>
+        <li><strong>청년미래적금 계좌개설</strong> — 계좌개설 기간 안에 개설합니다(이 기간에는 납입이 제한됩니다).</li>
+        <li><strong>청년도약계좌 특별중도해지</strong> — 취급은행 앱에서 '청년미래적금 가입 목적 특별중도해지'를 신청합니다. 그동안 낸 금액의 정부기여금과 이자소득 비과세가 그대로 유지된 해지 환급금을 받습니다.</li>
+        <li><strong>청년미래적금 납입 시작</strong> — 특별중도해지 다음 날(은행 처리 시간에 따라 달라질 수 있음)부터 납입할 수 있습니다.</li>
+      </ol>
+      <p>
+        주의할 점이 있습니다. 청년도약계좌 해지 환급금을 청년미래적금에 <strong>일시납입하는 것은 지원되지 않으며</strong>,
+        청년도약계좌를 5년 만기까지 유지한 사람은 청년미래적금 가입 대상이 아닙니다. 계좌개설 기간 안에 특별중도해지를 마치지 않으면
+        청년미래적금에 납입할 수 없습니다.
+      </p>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <caption>청년도약계좌와 청년미래적금 비교 (금융위원회 2026년 안내)</caption>
+          <thead>
+            <tr>
+              <th scope="col">구분</th>
+              <th scope="col">청년미래적금 일반형</th>
+              <th scope="col">청년미래적금 우대형</th>
+              <th scope="col">청년도약계좌</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">최대 월 납입액</th><td>50만 원</td><td>50만 원</td><td>70만 원</td></tr>
+            <tr><th scope="row">가입기간</th><td>3년</td><td>3년</td><td>5년</td></tr>
+            <tr><th scope="row">최대 총 납입원금</th><td>1,800만 원</td><td>1,800만 원</td><td>4,200만 원</td></tr>
+            <tr><th scope="row">최고 금리</th><td colspan="2">연 7~8% (3년 고정)</td><td>연 6.0% (3년 고정 후 2년 변동)</td></tr>
+            <tr><th scope="row">정부기여금 지급률</th><td>납입액의 6%</td><td>납입액의 12%</td><td>소득구간별 3~6% (월 최대 2.1만~3.3만 원)</td></tr>
+            <tr><th scope="row">최대 연 수익률(단리 환산)</th><td>약 14.4%</td><td>약 19.4%</td><td>약 9.2%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small text-muted">
+        위 최대 연 수익률은 연 8% 금리(미래적금)·연 6% 금리(도약계좌)·비과세·기여금을 일반 과세 적금 금리로 환산한 금융위원회 안내 기준입니다.
+        실제 수익률은 가입 은행의 우대금리 조건과 납입액에 따라 달라집니다.
+      </p>
+
+      <h3>⑤ ISA·일반 과세 적금과 비교하면</h3>
+      <p>
+        <strong>ISA(개인종합자산관리계좌)</strong>는 예금·펀드·ETF 등을 한 계좌에 담아 운용하면서 계좌 안의 이익과 손실을 통산해
+        순수익에 대해 세제 혜택을 주는 계좌입니다. 의무가입기간은 3년이고, 연 2,000만 원(5년 최대 1억 원)까지 납입할 수 있습니다.
+        일반형은 순수익 200만 원, 서민형(총급여 5,000만 원·종합소득 3,800만 원 이하)은 400만 원까지 비과세이며, 초과분은 9.9%로 분리과세됩니다.
+        반면 <strong>일반 과세 적금</strong>은 이자소득세 15.4%(소득세 14% + 지방소득세 1.4%)를 냅니다.
+      </p>
+      <p>
+        월 50만 원씩 3년, 비교 수익률 연 5%로 가정하면(서민형 ISA 기준) 청년미래적금 우대형은 2,226만 9,000원,
+        일반형은 2,110만 5,750원, ISA는 1,938만 7,500원, 일반 과세 적금은 1,917만 3,825원입니다.
+        같은 수익률이라면 청년미래적금의 정부기여금과 이자소득 비과세가 가장 큰 차이를 만듭니다.
+        위 계산기의 'ISA·일반 적금 예상 수익률'을 바꿔 보면 운용 성과에 따라 결과가 어떻게 달라지는지 확인할 수 있습니다.
+      </p>
+
+      <h3>⑥ 2026년 모집 일정과 2027년 3차 모집</h3>
+      <ul>
+        <li><strong>1차 모집</strong> — 가입신청 2026.6.22~7.3, 심사 7.6~7.24, 계좌개설 7.27~8.7 (1991.1.1생~2007.8.7생)</li>
+        <li><strong>2차 모집</strong> — 가입신청 2026.10.7~10.16, 심사 10.19~11.13, 계좌개설 11.16~11.27 (1991.11.17생~2007.11.27생). 10월 7~8일은 출생연도 끝자리 홀·짝제를 운영했습니다.</li>
+        <li><strong>취급기관</strong> — 농협, 신한, 우리, 하나, 기업, 국민, 수협, iM, 부산, 광주, 전북, 경남, 카카오, 우정사업본부 (14개사, 토스뱅크는 3차 모집부터 참여 예정)</li>
+        <li><strong>3차 모집(2027년 예정)</strong> — 2027년 정부 예산안이 국회 심의를 거쳐 확정되면 가입대상이 모든 청년으로 확대되고, 우대형 기여금 매칭비율이 12%에서 15%(지방 중소기업 근무 시 25%)로 상향될 예정입니다. 기존 가입자에게도 상향된 기여금을 소급 지급할 예정이라고 금융위원회는 안내했습니다.</li>
+      </ul>
+
+      <h3>⑦ 샘플로 풀어 보는 계산</h3>
+      <p>
+        계산기 위의 <strong>중소기업 청년 샘플</strong>을 누르면 1997년생, 중소기업 재직, 총급여 3,200만 원, 가구 중위소득 150% 이하, 월 50만 원, 금리 7% 조건이 한 번에 들어갑니다.
+      </p>
+      <ul>
+        <li>나이: 2026년 기준 29세, 병역 0개월 → 만 19~34세 충족</li>
+        <li>소득: 총급여 3,200만 원 → 우대형 기준(3,600만 원 이하) 충족</li>
+        <li>직종·가구: 중소기업 재직 + 가구 150% 이하 → <strong>우대형(12%) 판정</strong></li>
+        <li>3년 만기: 원금 1,800만 원 + 정부기여금 216만 원 + 비과세이자 2,109,000원 = <strong>22,269,000원</strong> (일반 적금 환산 연 18.2%)</li>
+        <li>3년 비교(월 50만 원·비교 수익률 5%): ISA 서민형 19,387,500원 · 일반 과세 적금 19,173,825원</li>
+      </ul>
+      <p class="small text-muted">
+        위 숫자는 가상의 예시이며 실제 우대금리 조건과 심사 결과에 따라 달라집니다.
+      </p>
+
+      <h3 id="faq">⑧ 자주 묻는 질문</h3>
+      <div class="faq">
+        <details open>
+          <summary>청년미래적금 가입 대상은 누구인가요?</summary>
+          <div class="answer">
+            <p>
+              가입일 현재 만 19~34세(병역 이행기간은 최대 6년 차감)이면서 직전 과세기간 총급여 7,500만 원(종합소득 6,300만 원) 이하
+              또는 연매출 3억 원 이하 소상공인이고, 가구 중위소득 200% 이하(맞벌이 2인 가구 250% 이하)인 청년입니다.
+              우대형은 총급여 3,600만 원(종합소득 2,600만 원) 이하 중소기업 재직·신규취업자 또는 연매출 1억 원 이하 소상공인으로서
+              가구 중위소득 150% 이하(맞벌이 2인 200% 이하)인 경우입니다.
+            </p>
+          </div>
+        </details>
+
+        <details>
+          <summary>청년미래적금 우대형과 일반형은 어떻게 다른가요?</summary>
+          <div class="answer">
+            <p>
+              우대형은 납입액의 12%, 일반형은 6%를 정부 기여금으로 매칭합니다. 월 50만 원씩 3년 납입하면 우대형은 기여금 216만 원,
+              일반형은 108만 원이고 이자소득 비과세는 같습니다. 총급여 6,000만 원(종합소득 4,800만 원)을 넘어
+              7,500만 원(종합소득 6,300만 원) 이하인 구간은 기여금 없이 이자소득 비과세 혜택만 받습니다.
+            </p>
+          </div>
+        </details>
+
+        <details>
+          <summary>청년미래적금에 월 50만 원씩 3년 넣으면 얼마를 받나요?</summary>
+          <div class="answer">
+            <p>
+              연 7% 금리를 가정하면 일반형은 원금 1,800만 원에 정부기여금 108만 원, 이자 약 202만 원을 더해 약 2,110만 원
+              (일반 단리 적금 연 13.2% 수준)이고, 우대형은 기여금 216만 원과 이자 약 211만 원을 더해 약 2,227만 원(연 18.2% 수준)입니다.
+              연 8%라면 일반형 약 2,138만 원, 우대형 약 2,255만 원입니다. 기여금 이자는 기본금리 5%를 적용합니다.
+            </p>
+          </div>
+        </details>
+
+        <details>
+          <summary>청년도약계좌에서 청년미래적금으로 갈아타도 손해가 없나요?</summary>
+          <div class="answer">
+            <p>
+              청년미래적금 가입 승인을 받은 뒤 계좌개설 기간 안에 기존 청년도약계좌를 '청년미래적금 가입 목적 특별중도해지'하면
+              그때까지의 정부기여금과 이자소득 비과세 혜택을 유지한 채 환급받을 수 있습니다. 다만 해지 환급금을 청년미래적금에
+              일시납입하는 것은 되지 않으며, 청년도약계좌를 5년 만기까지 유지한 사람은 청년미래적금에 가입할 수 없습니다.
+            </p>
+          </div>
+        </details>
+
+        <details>
+          <summary>병역을 다녀왔는데 나이는 어떻게 계산하나요?</summary>
+          <div class="answer">
+            <p>
+              가입일 현재 연령에서 병역 이행기간을 최대 6년(72개월)까지 빼고 계산합니다. 예를 들어 현재 35세인 사람이
+              2년 복무했다면 33세로 보아 가입할 수 있습니다. 이 계산기는 2026년 모집 기준 출생연도로 계산하므로
+              생일 전후 1살 차이는 실제 모집공고의 생년월일 기준으로 확인하세요.
+            </p>
+          </div>
+        </details>
+
+        <details>
+          <summary>청년미래적금과 ISA 중 어느 쪽이 유리한가요?</summary>
+          <div class="answer">
+            <p>
+              청년미래적금은 정부기여금 6~12%와 이자소득 전액 비과세가 붙어 ISA(일반형 순수익 200만 원·서민형 400만 원까지 비과세,
+              초과분 9.9% 분리과세)보다 유리한 경우가 많습니다. 다만 ISA는 연 2,000만 원까지 납입할 수 있고 펀드·ETF 등
+              운용 수익률에 따라 결과가 달라지므로, 같은 월 납입액·3년·같은 수익률 가정으로 비교해 보세요.
+            </p>
+          </div>
+        </details>
+
+        <details>
+          <summary>계산 결과가 실제 만기 수령액과 다른 이유는 무엇인가요?</summary>
+          <div class="answer">
+            <p>
+              이 계산기는 금융위원회 2026년 안내와 조세특례제한법을 바탕으로 단리·매월 정액 납입을 가정한 모의 계산기입니다.
+              실제 만기 수령액은 은행별 우대금리 조건(급여이체·카드·자동이체 등), 납입 시기와 금액, 가입 유형 심사 결과에 따라
+              달라질 수 있습니다.
+            </p>
+          </div>
+        </details>
+
+        <details>
+          <summary>2027년 청년미래적금 3차 모집에서 달라지는 점이 있나요?</summary>
+          <div class="answer">
+            <p>
+              금융위원회 안내에 따르면 2027년 예산안이 국회 심의를 거쳐 확정되면 청년미래적금 가입대상이 모든 청년으로 확대되고
+              우대형 기여금 매칭비율이 12%에서 15%(지방 중소기업 근무 시 25%)로 상향될 예정이며, 기존 가입자에게도 소급 지급될 예정입니다.
+              확정 내용은 3차 모집 공고에서 확인하세요.
+            </p>
+          </div>
+        </details>
+      </div>
+
+      <p class="callout" style="margin-top:22px">
+        <span class="ico" aria-hidden="true">※</span>
+        <span>이 사이트의 모든 계산 결과는 <strong>모의 계산 결과이며 실제 만기 수령액은 은행별 우대금리 조건, 납입 시기·금액,
+          정부기여금 심사 결과에 따라 달라질 수 있습니다.</strong> 기준 자료는 금융위원회 보도자료(2026.5.14 · 5.29 · 6.15 · 6.22 · 9.16 · 9.30),
+          서민금융진흥원, 은행연합회 소비자포털, 조세특례제한법 제91조의25·제91조의22·제91조의18 및 같은 법 시행령 제93조의11입니다.
+          가입 전 취급은행과 <a href="https://www.fsc.go.kr" target="_blank" rel="noopener">금융위원회</a> 공고를 꼭 확인하세요.</span>
+      </p>
+    </article>
+
+    <!-- ── 다른 계산기 ─────────────────────────────────────── -->
+    <nav class="next-links" aria-label="다른 계산기">
+      <a href="https://nannanii.github.io/gongmuwon-calc/">
+        <strong>공무원 봉급·실수령액 계산기</strong>
+        <span>2026년 봉급표로 이번 달 통장에 들어올 금액</span>
+      </a>
+      <a href="https://nannanii.github.io/year-end-tax-calc/">
+        <strong>2026 연말정산 환급액 계산기</strong>
+        <span>총급여와 지출만 넣고 예상 환급액 확인</span>
+      </a>
+      <a href="about.html">
+        <strong>사이트 소개·계산 기준</strong>
+        <span>근거 법령과 면책공고, 문의처</span>
+      </a>
+    </nav>
+
+    <!-- [광고 슬롯 ③] 하단 (푸터 위) -->
+    <div class="ad-slot" aria-hidden="true" style="margin-bottom:0">광고 영역 · 하단</div>
+
+    <noscript>
+      <p class="callout" style="margin-top:20px">
+        <span class="ico" aria-hidden="true">!</span>
+        <span>이 계산기는 자바스크립트로 동작합니다. 브라우저에서 자바스크립트를 켜면 계산 결과가 표시됩니다.</span>
+      </p>
+    </noscript>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">적</span>
+          <span class="brand-name">청년적금 비교 계산기<small>2026 청년미래적금·ISA · 무료</small></span>
+        </a>
+        <p>
+          2026년 청년미래적금·청년도약계좌·ISA 안내를 바탕으로 가입 유형 판정과 3년 만기 예상 수령액을
+          계산합니다. 모든 계산은 사용자의 브라우저에서만 이루어지며 입력값이 서버로 전송되지 않습니다.
+        </p>
+      </div>
+      <div>
+        <h4>바로가기</h4>
+        <ul>
+          <li><a href="#calc">가입 판정·계산</a></li>
+          <li><a href="#compare">3년 만기 비교</a></li>
+          <li><a href="#rollover">도약계좌 갈아타기</a></li>
+          <li><a href="#faq">자주 묻는 질문</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>안내</h4>
+        <ul>
+          <li><a href="about.html">사이트 소개·면책공고</a></li>
+          <li><a href="privacy.html">개인정보처리방침</a></li>
+          <li><a href="https://www.fsc.go.kr" target="_blank" rel="noopener">금융위원회</a></li>
+          <li><a href="https://portal.kfb.or.kr" target="_blank" rel="noopener">은행연합회 소비자포털</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 청년적금 비교 계산기. 본 사이트는 정부·공공기관과 무관한 개인 운영 정보 제공 사이트입니다.</span>
+      <span>기준: 금융위원회 2026년 청년미래적금 안내 · 조세특례제한법 제91조의25 · 제91조의22 · 제91조의18</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

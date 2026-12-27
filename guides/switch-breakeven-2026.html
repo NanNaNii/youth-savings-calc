@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>청년도약계좌 유지 vs 청년미래적금 갈아타기 손익분기 (2026) | 청년적금 비교 계산기</title>
+<meta name="description" content="월 50만 원씩 5년 동일 납입 기준으로 청년도약계좌 5년 유지와 청년미래적금 3년+일반 과세 적금 2년을 비교했습니다. 총급여 2,400만~7,000만 원 구간별 차이와 손익분기 미래적금 금리(우대형 10.5%·일반형 12.8~13.6%·비과세 13.3%), 갈아타기 절차를 정리했습니다.">
+<meta name="author" content="청년적금 비교 계산기">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0e2440">
+<meta name="format-detection" content="telephone=no">
+
+<!-- Google AdSense 사이트 소유 확인 -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9350184726205705" crossorigin="anonymous"></script>
+
+<link rel="canonical" href="https://nannanii.github.io/youth-savings-calc/guides/switch-breakeven-2026.html">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="청년적금 비교 계산기">
+<meta property="og:title" content="청년도약계좌 유지 vs 청년미래적금 갈아타기 손익분기 (2026)">
+<meta property="og:description" content="5년 동일 납입 기준 총급여 구간별 차이와 손익분기 미래적금 금리를 계산기 공식으로 비교했습니다.">
+<meta property="og:url" content="https://nannanii.github.io/youth-savings-calc/guides/switch-breakeven-2026.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="청년도약계좌 유지 vs 청년미래적금 갈아타기 손익분기 (2026)">
+<meta name="twitter:description" content="5년 동일 납입 기준 총급여 구간별 차이와 손익분기 미래적금 금리를 계산기 공식으로 비교했습니다.">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f2f57'/%3E%3Ctext x='16' y='22' font-family='Helvetica,Arial,sans-serif' font-size='15' font-weight='bold' fill='%23fff' text-anchor='middle'%3E%EC%A0%81%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "청년도약계좌 유지 vs 청년미래적금 갈아타기 손익분기 (2026)",
+      "description": "5년 동일 납입 기준 총급여 구간별 차이와 손익분기 미래적금 금리를 계산기 공식으로 비교했습니다.",
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-12-27",
+      "dateModified": "2026-12-27",
+      "mainEntityOfPage": "https://nannanii.github.io/youth-savings-calc/guides/switch-breakeven-2026.html",
+      "author": {
+        "@type": "Organization",
+        "name": "청년적금 비교 계산기",
+        "url": "https://nannanii.github.io/youth-savings-calc/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "청년적금 비교 계산기",
+        "url": "https://nannanii.github.io/youth-savings-calc/"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "nannanii.github.io 계산기",
+        "url": "https://nannanii.github.io/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "계산기 포털",
+          "item": "https://nannanii.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "청년적금 비교 계산기",
+          "item": "https://nannanii.github.io/youth-savings-calc/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "청년도약계좌 유지 vs 청년미래적금 손익분기",
+          "item": "https://nannanii.github.io/youth-savings-calc/guides/switch-breakeven-2026.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "청년도약계좌를 5년 만기까지 유지하면 청년미래적금으로 갈아탈 수 없나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 청년도약계좌를 5년 만기까지 유지한 사람은 청년미래적금 가입 대상이 아닙니다. 갈아타기는 청년미래적금 가입 승인을 받은 뒤 계좌개설 기간 안에 기존 청년도약계좌를 '청년미래적금 가입 목적 특별중도해지'하는 방식으로만 가능합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "도약계좌를 해지하면 그동안 받은 정부기여금을 토해 내야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "청년미래적금 가입 목적의 특별중도해지를 하면 그동안 낸 금액의 정부기여금과 이자소득 비과세 혜택이 그대로 유지된 해지 환급금을 받습니다. 다만 해지 환급금을 청년미래적금에 일시납입하는 것은 지원되지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "월 50만 원씩 5년을 납입하면 도약계좌 유지가 항상 유리한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "이 가이드의 가정(도약계좌 연 5.5~6.0%, 미래적금 연 7%, 남은 2년 일반 과세 적금 연 5%)에서는 모든 소득 구간에서 도약계좌 유지가 96만~182만 원 더 많았습니다. 다만 미래적금 금리가 우대형 10.5%, 일반형 12.8~13.6%, 비과세 전용 13.3% 수준까지 오르면 손익분기가 바뀝니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "2027년 3차 모집에서 우대형 기여금이 오른다고 들었는데요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "금융위원회 안내에 따르면 2027년 예산안이 국회 심의를 거쳐 확정되면 가입 대상이 모든 청년으로 확대되고 우대형 기여금 매칭비율이 12%에서 15%(지방 중소기업 근무 시 25%)로 상향될 예정입니다. 기존 가입자에게도 소급 지급될 예정이라고 안내됐지만 확정 내용은 3차 모집 공고에서 확인해야 합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  /* ── 심화 가이드 전용 ───────────────────────────── */
+  .breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 16px 0 0; font-size: .82rem; color: var(--muted); }
+  .breadcrumb a { color: var(--muted); }
+  .breadcrumb a:hover { color: var(--brand); }
+  .breadcrumb span { color: #b4c3d6; }
+  .breadcrumb strong { color: var(--ink-2); font-weight: 700; }
+  .guide-hero { padding: 16px 0 4px; }
+  .guide-hero h1 { font-size: clamp(1.5rem, 4.2vw, 2.2rem); font-weight: 800; letter-spacing: -.035em; }
+  .guide-hero .lead { max-width: 74ch; }
+  .guide-article { margin-top: 18px; }
+  .guide-article h2 { scroll-margin-top: 14px; }
+  .guide-article h2 .no { display: inline-flex; align-items: center; justify-content: center; width: 1.55em; height: 1.55em; margin-right: 8px; border-radius: 8px; background: var(--brand-soft); color: var(--brand-dark); font-size: .72em; font-weight: 800; vertical-align: 2px; }
+  .key-figures { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin: 16px 0 4px; }
+  .key-figures > div { background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 13px 15px; }
+  .key-figures span { display: block; font-size: .76rem; font-weight: 600; color: var(--muted); }
+  .key-figures strong { display: block; margin-top: 3px; font-size: 1.1rem; font-weight: 800; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+  .key-figures small { display: block; margin-top: 2px; font-size: .74rem; color: var(--muted); }
+  .cta-box { margin: 24px 0 0; padding: 20px 22px; border-radius: 16px; background: linear-gradient(150deg, #10305a 0%, #1a4a8c 60%, #1b56a8 100%); color: #fff; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
+  .cta-box strong { display: block; font-size: 1.04rem; font-weight: 800; color: #fff; }
+  .cta-box span { display: block; margin-top: 4px; font-size: .86rem; color: #d6e3f7; }
+  .cta-box a { flex: none; display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px; background: #fff; color: var(--brand-dark); font-weight: 800; font-size: .92rem; text-decoration: none; }
+  .cta-box a:hover { transform: translateY(-1px); }
+  .series-links { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); margin-top: 16px; margin-bottom: 8px; }
+  @media (min-width: 720px) { .series-links { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .series-links a { display: block; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; color: var(--ink); box-shadow: var(--shadow); text-decoration: none; transition: transform .14s, border-color .15s; }
+  .series-links a:hover { transform: translateY(-2px); border-color: var(--line-strong); }
+  .series-links strong { display: block; font-size: .95rem; font-weight: 800; }
+  .series-links span { display: block; margin-top: 4px; font-size: .8rem; color: var(--muted); }
+  .data-table td.num, .data-table th.num { text-align: right; white-space: nowrap; }
+  .data-table td.strong { font-weight: 800; color: var(--ink); }
+  .data-table td.pos { color: var(--teal); font-weight: 800; }
+  .data-table td.neg { color: var(--red); font-weight: 800; }
+  .check-list { list-style: none; padding-left: 0; margin-top: 10px; }
+  .check-list li { position: relative; padding-left: 24px; margin-top: 8px; }
+  .check-list li::before { content: ""; position: absolute; left: 2px; top: .45em; width: 10px; height: 6px; border-left: 2px solid var(--teal); border-bottom: 2px solid var(--teal); transform: rotate(-45deg); }
+  .article .note { font-size: .8rem; color: var(--muted); margin-top: 6px; }
+  @media (max-width: 560px) { .cta-box { padding: 18px; } .cta-box a { width: 100%; justify-content: center; } }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로 가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">적</span>
+      <span class="brand-name">청년적금 비교 계산기<small>2026 청년미래적금·ISA · 무료</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../index.html#calc">가입 판정·계산</a>
+      <a href="../index.html#compare">3년 비교</a>
+      <a href="../index.html#rollover">도약계좌 갈아타기</a>
+      <a href="../index.html#guide">계산 원리</a>
+      <a href="../index.html#faq">자주 묻는 질문</a>
+      <a href="../about.html">사이트 소개</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="현재 위치">
+      <a href="https://nannanii.github.io/">계산기 포털</a><span aria-hidden="true">›</span>
+      <a href="../index.html">청년적금 비교 계산기</a><span aria-hidden="true">›</span>
+      <strong>청년도약계좌 유지 vs 청년미래적금 손익분기</strong>
+    </nav>
+
+    <section class="hero guide-hero">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>2026년 기준 · 도약계좌 유지·갈아타기 비교</p>
+      <h1>청년도약계좌 유지 vs 청년미래적금 갈아타기 손익분기</h1>
+      <p class="lead">월 50만 원씩 5년을 납입한다고 가정하고, 청년도약계좌를 그대로 유지하는 경우와 청년미래적금 3년 만기 후 남은 2년을 일반 과세 적금에 넣는 경우를 같은 조건에서 비교했습니다.</p>
+      <div class="hero-meta">
+        <span class="chip"><strong>비교 기준</strong> 월 50만 원 × 60개월</span>
+        <span class="chip"><strong>미래적금</strong> 3년 · 우대형 12% · 일반형 6%</span>
+        <span class="chip"><strong>도약계좌</strong> 5년 · 가정금리 5.5~6.0%</span>
+        <span class="chip"><strong>남은 2년</strong> 일반 과세 적금 5% · 세율 15.4%</span>
+      </div>
+    </section>
+
+    <article class="article guide-article">
+      <h2>같은 5년·같은 월 50만 원으로 맞춰 비교했습니다</h2>
+      <p>
+        청년도약계좌를 유지할지, 청년미래적금으로 갈아탈지 판단하려면 두 상품의 만기와 납입 한도가 달라
+        조건을 맞춰야 합니다. 청년도약계좌는 5년 만기·월 최대 70만 원, 청년미래적금은 3년 만기·월 최대
+        50만 원입니다. 이 가이드는 두 상품 모두 <strong>월 50만 원씩 5년(60개월) 납입</strong>으로 총 납입액을
+        똑같이 맞춰 비교했습니다.
+      </p>
+      <ul>
+        <li><strong>도약계좌 유지</strong> — 청년도약계좌 5년(60개월), 월 50만 원. 금리는 기본 4.5% + 소득우대 0.5%(총급여 2,400만 원 이하) + 은행우대 1.0%로 연 5.5~6.0%, 정부기여금은 소득구간별 매칭입니다.</li>
+        <li><strong>미래적금 갈아타기</strong> — 청년미래적금 3년(36개월) 만기 수령액 + 남은 2년(24개월)은 같은 월 50만 원을 일반 과세 적금(연 5%, 이자소득세 15.4%)에 납입합니다. ISA는 의무가입 3년이라 남은 2년 운용에는 적용하기 어려워 일반 과세 적금으로 계산했습니다.</li>
+        <li><strong>공통 가정</strong> — 청년미래적금 금리는 연 7%, 월 50만 원 정액 납입, 단리, 원 단위 버림(세금은 원 단위 반올림). 계산기의 만기 계산 함수(청년미래적금·청년도약계좌·일반 과세 적금)와 같은 수식을 사용했습니다.</li>
+      </ul>
+      <div class="formula">
+        미래적금 3년 만기 = 원금(월 50만 × 36) + 정부기여금(월 납입액 × 12% 또는 6% × 36) + 예금 이자(월 50만 × 연 7% × 55.5) + 기여금 이자(월 기여금 × 기본금리 5% × 55.5)<br>
+        남은 2년 일반 과세 적금 = 원금(월 50만 × 24) + 이자(월 50만 × 연 5% × 25.0) − 이자소득세 15.4%<br>
+        도약계좌 5년 = 원금(월 50만 × 60) + 정부기여금(구간별 × 60) + 예금·기여금 이자(연 5.5~6.0% × 152.5)
+      </div>
+
+      <h2>핵심 비교표 — 7% 금리 기준, 도약 유지가 모든 구간에서 더 많습니다</h2>
+      <div class="key-figures">
+        <div><span>우대형(총급여 3,200만)</span><strong>-968,912원</strong><small>미래적금 경로 − 도약 유지, 손익분기 10.5%</small></div>
+        <div><span>일반형(총급여 4,500만)</span><strong>-1,824,418원</strong><small>미래적금 경로 − 도약 유지, 손익분기 13.6%</small></div>
+        <div><span>비과세 전용(총급여 6,500만)</span><strong>-1,722,500원</strong><small>미래적금 경로 − 도약 유지, 손익분기 13.3%</small></div>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <caption>청년도약계좌 5년 유지 vs 청년미래적금 3년 + 일반 과세 적금 2년 (월 50만 원 × 60개월, 미래적금 연 7%·일반 적금 연 5%, 단위: 원)</caption>
+          <thead>
+            <tr>
+              <th scope="col">총급여</th>
+              <th scope="col">미래적금 유형</th>
+              <th scope="col">미래적금 3년 수령액</th>
+              <th scope="col">남은 2년 일반 적금</th>
+              <th scope="col">5년 경로 합계 (A)</th>
+              <th scope="col">도약 5년 유지 (B)</th>
+              <th scope="col">A − B</th>
+              <th scope="col">손익분기 미래적금 금리</th>
+            </tr>
+          </thead>
+          <tbody>
+          <tr>
+            <th scope="row">24,000,000원</th>
+            <td>우대형 12%</td>
+            <td class="num">22,269,000</td>
+            <td class="num">12,528,750</td>
+            <td class="num strong">34,797,750</td>
+            <td class="num">36,442,050</td>
+            <td class="num neg">-1,644,300</td>
+            <td class="num">13.0%</td>
+          </tr>
+          <tr>
+            <th scope="row">32,000,000원</th>
+            <td>우대형 12%</td>
+            <td class="num">22,269,000</td>
+            <td class="num">12,528,750</td>
+            <td class="num strong">34,797,750</td>
+            <td class="num">35,766,662</td>
+            <td class="num neg">-968,912</td>
+            <td class="num">10.5%</td>
+          </tr>
+          <tr>
+            <th scope="row">45,000,000원</th>
+            <td>일반형 6%</td>
+            <td class="num">21,105,750</td>
+            <td class="num">12,528,750</td>
+            <td class="num strong">33,634,500</td>
+            <td class="num">35,458,918</td>
+            <td class="num neg">-1,824,418</td>
+            <td class="num">13.6%</td>
+          </tr>
+          <tr>
+            <th scope="row">55,000,000원</th>
+            <td>일반형 6%</td>
+            <td class="num">21,105,750</td>
+            <td class="num">12,528,750</td>
+            <td class="num strong">33,634,500</td>
+            <td class="num">35,219,562</td>
+            <td class="num neg">-1,585,062</td>
+            <td class="num">12.8%</td>
+          </tr>
+          <tr>
+            <th scope="row">65,000,000원</th>
+            <td>비과세 전용</td>
+            <td class="num">19,942,500</td>
+            <td class="num">12,528,750</td>
+            <td class="num strong">32,471,250</td>
+            <td class="num">34,193,750</td>
+            <td class="num neg">-1,722,500</td>
+            <td class="num">13.3%</td>
+          </tr>
+          <tr>
+            <th scope="row">70,000,000원</th>
+            <td>비과세 전용</td>
+            <td class="num">19,942,500</td>
+            <td class="num">12,528,750</td>
+            <td class="num strong">32,471,250</td>
+            <td class="num">34,193,750</td>
+            <td class="num neg">-1,722,500</td>
+            <td class="num">13.3%</td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        월 50만 원씩 5년을 납입하면(원금 3,000만 원) 총급여 2,400만 원 구간에서는 도약계좌 유지가
+        1,644,300원, 3,200만 원 구간에서는 968,912원 더 많습니다. 일반형
+        구간(총급여 4,500만 원)에서는 차이가 1,824,418원으로 가장 크고, 5,500만 원은
+        1,585,062원, 비과세 전용 구간(6,500만·7,000만 원)은 1,722,500원입니다.
+        즉 연 7% 금리를 가정하면 모든 구간에서 5년 동일 납입 기준 도약계좌 유지가 유리합니다.
+      </p>
+
+      <h2>왜 도약계좌 유지가 유리하게 나오나 — 구성 항목 비교</h2>
+      <p>
+        미래적금은 정부기여금 비율이 높지만(우대형 12%·일반형 6%) 3년 만기까지밖에 적용되지 않고, 도약계좌는
+        기여금 비율이 낮은 대신 5년 내내 이자와 기여금이 붙습니다. 아래 표에서 두 상품의 기여금과 이자를
+        항목별로 비교해 보세요.
+      </p>
+      <div class="table-wrap">
+        <table class="data-table">
+          <caption>미래적금(3년)과 도약계좌(5년) 구성 항목 비교 — 월 50만 원 기준 (단위: 원)</caption>
+          <thead>
+            <tr>
+              <th scope="col">총급여·유형</th>
+              <th scope="col">미래적금 기여금</th>
+              <th scope="col">미래적금 이자</th>
+              <th scope="col">도약 가정금리</th>
+              <th scope="col">도약 월 기여금</th>
+              <th scope="col">도약 기여금</th>
+              <th scope="col">도약 이자</th>
+            </tr>
+          </thead>
+          <tbody>
+          <tr>
+            <th scope="row">24,000,000원 · 우대형 12%</th>
+            <td class="num">2,160,000</td>
+            <td class="num">2,109,000</td>
+            <td class="num">6.0%</td>
+            <td class="num">27,000원</td>
+            <td class="num">1,620,000</td>
+            <td class="num">4,822,050</td>
+          </tr>
+          <tr>
+            <th scope="row">32,000,000원 · 우대형 12%</th>
+            <td class="num">2,160,000</td>
+            <td class="num">2,109,000</td>
+            <td class="num">5.5%</td>
+            <td class="num">23,000원</td>
+            <td class="num">1,380,000</td>
+            <td class="num">4,386,662</td>
+          </tr>
+          <tr>
+            <th scope="row">45,000,000원 · 일반형 6%</th>
+            <td class="num">1,080,000</td>
+            <td class="num">2,025,750</td>
+            <td class="num">5.5%</td>
+            <td class="num">18,500원</td>
+            <td class="num">1,110,000</td>
+            <td class="num">4,348,918</td>
+          </tr>
+          <tr>
+            <th scope="row">55,000,000원 · 일반형 6%</th>
+            <td class="num">1,080,000</td>
+            <td class="num">2,025,750</td>
+            <td class="num">5.5%</td>
+            <td class="num">15,000원</td>
+            <td class="num">900,000</td>
+            <td class="num">4,319,562</td>
+          </tr>
+          <tr>
+            <th scope="row">65,000,000원 · 비과세 전용</th>
+            <td class="num">0</td>
+            <td class="num">1,942,500</td>
+            <td class="num">5.5%</td>
+            <td class="num">0원</td>
+            <td class="num">0</td>
+            <td class="num">4,193,750</td>
+          </tr>
+          <tr>
+            <th scope="row">70,000,000원 · 비과세 전용</th>
+            <td class="num">0</td>
+            <td class="num">1,942,500</td>
+            <td class="num">5.5%</td>
+            <td class="num">0원</td>
+            <td class="num">0</td>
+            <td class="num">4,193,750</td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        예를 들어 총급여 4,500만 원(일반형)은 미래적금 기여금 1,080,000원 vs 도약계좌 기여금 1,110,000원으로
+        기여금은 거의 비슷하지만, 이자는 미래적금 2,025,750원 vs 도약계좌 4,348,918원으로 두 배 넘게
+        차이가 납니다. 미래적금으로 갈아탄 뒤 남은 2년을 일반 과세 적금(연 5%)에 넣어도 세후 이자가
+        528,750원뿐이라, 5년 기준으로는 도약계좌 유지가 앞서게 됩니다.
+      </p>
+
+      <h2>미래적금 금리별 민감도 — 금리가 얼마나 높아야 역전되나</h2>
+      <div class="table-wrap">
+        <table class="data-table">
+          <caption>미래적금 금리 5~8%별 5년 경로 합계와 도약 유지 대비 차이 (월 50만 원, 단위: 원)</caption>
+          <thead>
+            <tr>
+              <th scope="col" rowspan="2">미래적금 금리</th>
+              <th scope="colgroup" colspan="2">우대형 32 (도약 35,766,662)</th>
+              <th scope="colgroup" colspan="2">일반형 45 (도약 35,458,918)</th>
+              <th scope="colgroup" colspan="2">비과세 65 (도약 34,193,750)</th>
+            </tr>
+            <tr>
+              <th scope="col">5년 경로 합계</th>
+              <th scope="col">A − B</th>
+              <th scope="col">5년 경로 합계</th>
+              <th scope="col">A − B</th>
+              <th scope="col">5년 경로 합계</th>
+              <th scope="col">A − B</th>
+            </tr>
+          </thead>
+          <tbody>
+          <tr>
+            <th scope="row">5%</th>
+            <td class="num">34,242,750</td>
+            <td class="num neg">-1,523,912</td>
+            <td class="num">33,079,500</td>
+            <td class="num neg">-2,379,418</td>
+            <td class="num">31,916,250</td>
+            <td class="num neg">-2,277,500</td>
+          </tr>
+          <tr>
+            <th scope="row">6%</th>
+            <td class="num">34,520,250</td>
+            <td class="num neg">-1,246,412</td>
+            <td class="num">33,357,000</td>
+            <td class="num neg">-2,101,918</td>
+            <td class="num">32,193,750</td>
+            <td class="num neg">-2,000,000</td>
+          </tr>
+          <tr>
+            <th scope="row">7%</th>
+            <td class="num">34,797,750</td>
+            <td class="num neg">-968,912</td>
+            <td class="num">33,634,500</td>
+            <td class="num neg">-1,824,418</td>
+            <td class="num">32,471,250</td>
+            <td class="num neg">-1,722,500</td>
+          </tr>
+          <tr>
+            <th scope="row">8%</th>
+            <td class="num">35,075,250</td>
+            <td class="num neg">-691,412</td>
+            <td class="num">33,912,000</td>
+            <td class="num neg">-1,546,918</td>
+            <td class="num">32,748,750</td>
+            <td class="num neg">-1,445,000</td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <caption>손익분기 미래적금 금리 — 이 금리 이상이면 미래적금 경로가 도약 유지와 같아지거나 유리 (월 50만 원, 0.1%p 단위 탐색)</caption>
+          <thead>
+            <tr><th scope="col">총급여</th><th scope="col">미래적금 유형</th><th scope="col">도약 가정금리</th><th scope="col">손익분기 미래적금 금리</th></tr>
+          </thead>
+          <tbody>
+          <tr><th scope="row">24,000,000원</th><td>우대형 12%</td><td class="num">6.0%</td><td class="num strong">13.0%</td></tr>
+          <tr><th scope="row">32,000,000원</th><td>우대형 12%</td><td class="num">5.5%</td><td class="num strong">10.5%</td></tr>
+          <tr><th scope="row">45,000,000원</th><td>일반형 6%</td><td class="num">5.5%</td><td class="num strong">13.6%</td></tr>
+          <tr><th scope="row">55,000,000원</th><td>일반형 6%</td><td class="num">5.5%</td><td class="num strong">12.8%</td></tr>
+          <tr><th scope="row">65,000,000원</th><td>비과세 전용</td><td class="num">5.5%</td><td class="num strong">13.3%</td></tr>
+          <tr><th scope="row">70,000,000원</th><td>비과세 전용</td><td class="num">5.5%</td><td class="num strong">13.3%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        현실적인 금리 범위(5~8%)에서는 도약계좌 유지가 계속 앞섭니다. 미래적금 경로가 도약 유지와 같아지려면
+        미래적금 금리가 우대형 10.5%, 일반형 12.8~13.6%, 비과세 전용 13.3% 수준(원리금 환산)이어야 합니다.
+        다만 이 결과는 도약계좌 금리를 5.5~6.0%로 고정하고 미래적금 만기 후 2년을 연 5% 일반 과세 적금으로
+        운용한다고 가정한 값이므로, 2027년 3차 모집에서 우대형 기여금이 15%로 상향(예정)되면 조건이 달라질 수
+        있습니다.
+      </p>
+
+      <h2>갈아타기 조건과 절차</h2>
+      <p>
+        청년도약계좌 신규 가입은 2025년 12월 31일로 끝났고, 기존 가입자만 계좌를 유지할 수 있습니다.
+        청년미래적금과 청년도약계좌는 원칙적으로 중복 가입이 안 되지만, 기존 청년도약계좌 가입자가 선택권을
+        지킬 수 있도록 <strong>청년미래적금 모집 기간에 한해 갈아타기</strong>가 허용됐습니다.
+      </p>
+      <ol class="step-list">
+        <li><strong>청년미래적금 가입 신청·심사</strong> — 가입 가능 통보를 받아야 합니다.</li>
+        <li><strong>청년미래적금 계좌개설</strong> — 계좌개설 기간 안에 개설합니다(이 기간에는 납입이 제한됩니다).</li>
+        <li><strong>청년도약계좌 특별중도해지</strong> — 취급은행 앱에서 '청년미래적금 가입 목적 특별중도해지'를 신청합니다. 그동안 낸 금액의 정부기여금과 이자소득 비과세가 그대로 유지된 해지 환급금을 받습니다.</li>
+        <li><strong>청년미래적금 납입 시작</strong> — 특별중도해지 다음 날(은행 처리 시간에 따라 달라질 수 있음)부터 납입할 수 있습니다.</li>
+      </ol>
+      <ul>
+        <li>청년도약계좌 해지 환급금을 청년미래적금에 <strong>일시납입하는 것은 지원되지 않습니다</strong>.</li>
+        <li>청년도약계좌를 5년 만기까지 유지한 사람은 청년미래적금 가입 대상이 아닙니다.</li>
+        <li>계좌개설 기간 안에 특별중도해지를 마치지 않으면 청년미래적금에 납입할 수 없습니다.</li>
+        <li>청년도약계좌에 월 70만 원을 납입 중이라면 미래적금 월 상한이 50만 원이므로, 갈아타면 월 납입액이 20만 원 줄어드는 점도 함께 봐야 합니다.</li>
+      </ul>
+
+      <h2>자주 묻는 질문</h2>
+      <div class="faq">
+        <details open>
+          <summary>청년도약계좌를 5년 만기까지 유지하면 청년미래적금으로 갈아탈 수 없나요?</summary>
+          <div class="answer"><p>네. 청년도약계좌를 5년 만기까지 유지한 사람은 청년미래적금 가입 대상이 아닙니다. 갈아타기는 청년미래적금 가입 승인을 받은 뒤 계좌개설 기간 안에 기존 청년도약계좌를 '청년미래적금 가입 목적 특별중도해지'하는 방식으로만 가능합니다.</p></div>
+        </details>
+        <details>
+          <summary>도약계좌를 해지하면 그동안 받은 정부기여금을 토해 내야 하나요?</summary>
+          <div class="answer"><p>청년미래적금 가입 목적의 특별중도해지를 하면 그동안 낸 금액의 정부기여금과 이자소득 비과세 혜택이 그대로 유지된 해지 환급금을 받습니다. 다만 해지 환급금을 청년미래적금에 일시납입하는 것은 지원되지 않습니다.</p></div>
+        </details>
+        <details>
+          <summary>월 50만 원씩 5년을 납입하면 도약계좌 유지가 항상 유리한가요?</summary>
+          <div class="answer"><p>이 가이드의 가정(도약계좌 연 5.5~6.0%, 미래적금 연 7%, 남은 2년 일반 과세 적금 연 5%)에서는 모든 소득 구간에서 도약계좌 유지가 96만~182만 원 더 많았습니다. 다만 미래적금 금리가 우대형 10.5%, 일반형 12.8~13.6%, 비과세 전용 13.3% 수준까지 오르면 손익분기가 바뀝니다.</p></div>
+        </details>
+        <details>
+          <summary>2027년 3차 모집에서 우대형 기여금이 오른다고 들었는데요?</summary>
+          <div class="answer"><p>금융위원회 안내에 따르면 2027년 예산안이 국회 심의를 거쳐 확정되면 가입 대상이 모든 청년으로 확대되고 우대형 기여금 매칭비율이 12%에서 15%(지방 중소기업 근무 시 25%)로 상향될 예정입니다. 기존 가입자에게도 소급 지급될 예정이라고 안내됐지만 확정 내용은 3차 모집 공고에서 확인해야 합니다.</p></div>
+        </details>
+      </div>
+      <p class="callout">
+        <span class="ico" aria-hidden="true">※</span>
+        <span>이 가이드의 금액은 금융위원회 2026년 안내와 조세특례제한법을 바탕으로 한 계산기의 <strong>모의 계산 결과</strong>입니다.
+          실제 만기 수령액은 은행별 우대금리 조건, 납입 시기·금액, 가입 유형 심사 결과, 도약계좌 금리 변동에 따라 달라질 수 있습니다.
+          가입·해지 전에 취급은행과 <a href="https://www.fsc.go.kr" target="_blank" rel="noopener">금융위원회</a> 공고를 확인하세요.</span>
+      </p>
+    </article>
+
+    <aside class="cta-box" aria-label="계산기 바로가기">
+      <div>
+        <strong>내 소득·월 납입액으로 도약계좌 vs 미래적금 비교하기</strong>
+        <span>총급여와 월 납입액을 넣으면 청년도약계좌 5년 유지와 청년미래적금 3년 만기 수령액을 나란히 보여 줍니다.</span>
+      </div>
+      <a href="../index.html#rollover">도약계좌 갈아타기 계산기 <span aria-hidden="true">→</span></a>
+    </aside>
+
+    <nav class="series-links" aria-label="이어서 볼 가이드">
+      <a href="eligibility-1993-2007.html">
+        <strong>1993~2007년생 청년미래적금 가입 가능 여부</strong>
+        <span>나이·병역·소득·가구소득·직종별 판정 사례</span>
+      </a>
+      <a href="https://nannanii.github.io/">
+        <strong>계산기 4종 통합 포털</strong>
+        <span>공무원·연말정산·청년적금·경매 계산기와 가이드 8편</span>
+      </a>
+      <a href="https://nannanii.github.io/auction-profit-calc/">
+        <strong>2026 부동산 경매 순수익 계산기</strong>
+        <span>취득세·대출이자·중개수수료 반영 세전 순수익</span>
+      </a>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <a class="brand" href="../index.html">
+          <span class="brand-mark" aria-hidden="true">적</span>
+          <span class="brand-name">청년적금 비교 계산기<small>2026 청년미래적금·ISA · 무료</small></span>
+        </a>
+        <p>
+          2026년 청년미래적금·청년도약계좌·ISA 안내를 바탕으로 가입 유형 판정과 3년 만기 예상 수령액을 계산합니다. 모든 계산은 사용자의 브라우저에서만 이루어지며 입력값이 서버로 전송되지 않습니다.
+        </p>
+      </div>
+      <div>
+        <h4>안내</h4>
+        <ul>
+          <li><a href="../about.html">사이트 소개·면책공고</a></li>
+          <li><a href="../privacy.html">개인정보처리방침</a></li>
+          <li><a href="mailto:gongmuwon.calc.help@gmail.com">gongmuwon.calc.help@gmail.com</a></li>
+          <li><a href="https://nannanii.github.io/">계산기 4종 통합 포털</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>심화 가이드</h4>
+        <ul>
+          <li><a href="eligibility-1993-2007.html">1993~2007년생 청년미래적금 가입 가능 여부</a></li>
+          <li><a href="https://nannanii.github.io/">계산기 4종 통합 포털</a></li>
+          <li><a href="https://nannanii.github.io/">전체 가이드 8편 보기</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 청년적금 비교 계산기. 본 사이트는 정부·공공기관과 무관한 개인 운영 정보 제공 사이트입니다.</span>
+      <span>기준: 금융위원회 2026년 청년미래적금 안내 · 조세특례제한법 제91조의25 · 제91조의22 · 제91조의18</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
